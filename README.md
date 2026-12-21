@@ -4,6 +4,14 @@
 
 तुर्केवाडी • माडवळे • चंदगड
 
+**शांतिनिकेतन एज्युकेशन सोसायटी (SES) यांच्या सहकार्याने समाजाच्या प्रगतीसाठी मोफत उपक्रम.**
+
+**श्री शिवाजी सुभेदार — अध्यक्ष | श्री केदार मोहिले — उपाध्यक्ष**
+
+**Powered by Shantiniketan Education Society (SES).** A free initiative for community progress, under the leadership of **Shri Shivaji Subhedar (President)** and **Kedar Mohile (Vice President)**.
+
+[Visit the official DnyanSetu website](https://kedarmohile.github.io/dnyansetu/)
+
 ## [💬 WhatsApp वर मार्गदर्शन मागा / WhatsApp पर सवाल पूछें / Ask for guidance on WhatsApp](https://wa.me/12622196714)
 
 **WhatsApp: +1 (262) 219-6714** — मराठी, हिंदी, इंग्रजी किंवा आपल्या चंदगडी बोलीत प्रश्न विचारा. लिहून किंवा व्हॉइस मेसेज पाठवून संपर्क करा. GitHub खाते किंवा स्वतःचा ईमेल आवश्यक नाही. विद्यार्थी, शिक्षक, शेतकरी, नोकरी करणारे, गृहिणी, व्यवसायिक आणि इतर प्रौढ सर्वांचे स्वागत आहे.
