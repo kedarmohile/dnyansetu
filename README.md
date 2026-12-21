@@ -1,4 +1,6 @@
-# ज्ञानसेतू | DnyanSetu
+# ज्ञानसेतू | GyanSetu
+
+<img src="assets/gyansetu-logo.webp" width="128" height="128" alt="GyanSetu round logo">
 
 **तुमचा जन्म कुठे झाला, यावर तुमचे भविष्य ठरत नाही.**
 
@@ -10,7 +12,7 @@
 
 **Powered by Shantiniketan Education Society (SES).** A free initiative for community progress, under the leadership of **Shri Shivaji Subhedar (President)** and **Kedar Mohile (Vice President)**.
 
-[Visit the official DnyanSetu website](https://kedarmohile.github.io/dnyansetu/)
+[Visit the official GyanSetu website](https://kedarmohile.github.io/dnyansetu/)
 
 ## [💬 WhatsApp वर मार्गदर्शन मागा / WhatsApp पर सवाल पूछें / Ask for guidance on WhatsApp](https://wa.me/12622196714)
 
@@ -52,9 +54,9 @@ WhatsApp चॅट सुरू झाली आहे. सध्या उत�
 
 ## English
 
-Your birthplace does not determine your destination. DnyanSetu welcomes students, teachers, parents, farmers, working adults, homemakers and entrepreneurs. Ask about careers, scholarships, colleges, farming, technology, skilled trades, business growth, exports, overseas study, AI or another practical goal.
+Your birthplace does not determine your destination. GyanSetu welcomes students, teachers, parents, farmers, working adults, homemakers and entrepreneurs. Ask about careers, scholarships, colleges, farming, technology, skilled trades, business growth, exports, overseas study, AI or another practical goal.
 
-[Message DnyanSetu on WhatsApp](https://wa.me/12622196714) using text or a voice note; no email or GitHub account is required. Text and voice intake and replies are available through the WhatsApp Business app, with manual review. Automated AI conversations are not live. If you cannot use WhatsApp, [open the private guidance form](https://docs.google.com/forms/d/e/1FAIpQLSe8-yzFHXEVbV2689N3s71jBNtrsKa7MRDZXjL33JkNeVCfKQ/viewform).
+[Message GyanSetu on WhatsApp](https://wa.me/12622196714) using text or a voice note; no email or GitHub account is required. Text and voice intake and replies are available through the WhatsApp Business app, with manual review. Automated AI conversations are not live. If you cannot use WhatsApp, [open the private guidance form](https://docs.google.com/forms/d/e/1FAIpQLSe8-yzFHXEVbV2689N3s71jBNtrsKa7MRDZXjL33JkNeVCfKQ/viewform).
 
 ### Learning and implementation resources
 

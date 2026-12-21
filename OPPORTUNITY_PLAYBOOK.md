@@ -1,4 +1,4 @@
-# DnyanSetu — Opportunity and guidance playbook
+# GyanSetu — Opportunity and guidance playbook
 
 **Mission:** Enable every person in the community to take a realistic next step toward education, better work, stronger enterprises, or solving an everyday problem. A person's village, age, English ability, formal qualifications, and current occupation are not reasons to exclude them. The service helps people make their own choices.
 

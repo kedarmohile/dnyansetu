@@ -1,4 +1,4 @@
-# DnyanSetu GenAI Lab — Learn, make, solve
+# GyanSetu GenAI Lab — Learn, make, solve
 
 A proposed no-cost-first learning path for rural learners, teachers, farmers, entrepreneurs and adults. This is a curriculum starter, not a hosted AI service. A teacher or guardian should supervise minors and choose age-appropriate tools. Participants should never upload private student, patient, financial, farm ownership, identity, customer or business-confidential data.
 
